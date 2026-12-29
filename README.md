@@ -234,55 +234,6 @@ When `profile.is_restricted` is enabled by an Administrator, a global amber warn
 | **Panels** | `react-resizable-panels` | `^4.10.0` | Flexible dashboard layout control |
 | **Linting & Automation** | ESLint + `puppeteer-core` | `^9.39.4` / `^25.11.0` | Code quality & automated browser verification |
 
----
-
-## 📸 Screenshots Gallery (Downloadable)
-
-All live captures are stored as individual **1440×900 PNG** files inside [`screenshots/live/`](./screenshots/live/) (plus complete role archives in [`screenshots/roles/`](./screenshots/roles/) and annotated versions in [`screenshots/annotated/`](./screenshots/annotated/)). Click any **⬇️ Download** link to save an individual screenshot separately.
-
-### 🌐 Public & Authentication Flow
-
-| Preview | Screen & Download |
-| :---: | :--- |
-| <img src="./screenshots/live/live_01_landing.png" width="380" alt="Landing Page" /> | **Landing Page** — Hero banner, features, technology overview & support modal.<br />[⬇️ Download `live_01_landing.png`](./screenshots/live/live_01_landing.png) |
-| <img src="./screenshots/live/live_02_register_roles.png" width="380" alt="Register Roles" /> | **Register — Role Selection** — Choose Farmer, Researcher, or Agri Officer.<br />[⬇️ Download `live_02_register_roles.png`](./screenshots/live/live_02_register_roles.png) |
-| <img src="./screenshots/live/live_04_login.png" width="380" alt="Login Page" /> | **Login Page** — Live JWT authentication form connected to `/api/auth/login/`.<br />[⬇️ Download `live_04_login.png`](./screenshots/live/live_04_login.png) |
-
-### 👨‍🌾 Farmer Portal (Live Backend Data)
-
-| Preview | Screen & Download |
-| :---: | :--- |
-| <img src="./screenshots/live/live_05_farmer_dashboard.png" width="380" alt="Farmer Dashboard" /> | **Analytics Dashboard** — Live auth toast, KPI cards, Recharts activity chart & live Anuradhapura weather alert (`27°C`, `89%` humidity, `Heavy Rain`).<br />[⬇️ Download `live_05_farmer_dashboard.png`](./screenshots/live/live_05_farmer_dashboard.png) |
-| <img src="./screenshots/live/live_06_satellite_map.png" width="380" alt="Satellite Monitoring" /> | **Satellite Monitoring** — Interactive Leaflet map with location search, farm boundary drawing & NDVI health legend.<br />[⬇️ Download `live_06_satellite_map.png`](./screenshots/live/live_06_satellite_map.png) |
-| <img src="./screenshots/live/live_07_ai_diagnosis.png" width="380" alt="AI Disease Diagnosis" /> | **AI Disease Diagnosis** — **`MODEL STATUS: ONLINE`**, active model `Watermelon-V1`, endpoint `/api/disease/analyze/` & leaf upload panel.<br />[⬇️ Download `live_07_ai_diagnosis.png`](./screenshots/live/live_07_ai_diagnosis.png) |
-| <img src="./screenshots/live/live_08_communications.png" width="380" alt="Communications Hub" /> | **Communications Hub** — Live online contacts (`Test user 123`, `gangula`), officer tab & regional broadcast alerts.<br />[⬇️ Download `live_08_communications.png`](./screenshots/live/live_08_communications.png) |
-| <img src="./screenshots/live/live_09_case_escalation.png" width="380" alt="Case Escalation" /> | **Case Escalation** — Live verified officers (`Sandaru`, `Demo Officer`) ready for 3-step expert consultation.<br />[⬇️ Download `live_09_case_escalation.png`](./screenshots/live/live_09_case_escalation.png) |
-| <img src="./screenshots/live/live_10_data_export.png" width="380" alt="Data Management" /> | **Data Management** — Live outbreak trends (`Healthy 75% · Mildew 15% · Anthracnose 10%`), dynamic alerts & PDF/Excel/CSV export.<br />[⬇️ Download `live_10_data_export.png`](./screenshots/live/live_10_data_export.png) |
-| <img src="./screenshots/live/live_11_settings.png" width="380" alt="Settings Module" /> | **System Settings** — Profile info, default GPS coordinates, broadcast alert toggle, theme & language (`EN / SI / TA`).<br />[⬇️ Download `live_11_settings.png`](./screenshots/live/live_11_settings.png) |
-| <img src="./screenshots/live/live_12_dashboard_dark.png" width="380" alt="Dark Mode Dashboard" /> | **Dark Mode Dashboard** — Full dark slate theme with synchronized Recharts tooltip & live weather metrics.<br />[⬇️ Download `live_12_dashboard_dark.png`](./screenshots/live/live_12_dashboard_dark.png) |
-
-### 🌾 Agricultural Officer Portal
-
-| Preview | Screen & Download |
-| :---: | :--- |
-| <img src="./screenshots/live/live_13_officer_review.png" width="380" alt="Officer Review Queue" /> | **Expert Review Queue** — Live officer session reviewing farmer-escalated diagnosis requests with search & filter controls.<br />[⬇️ Download `live_13_officer_review.png`](./screenshots/live/live_13_officer_review.png) |
-| <img src="./screenshots/live/live_14_officer_broadcast.png" width="380" alt="Officer Broadcasts" /> | **Officer Communications & Broadcasts** — Direct consultations & regional alert broadcasting.<br />[⬇️ Download `live_14_officer_broadcast.png`](./screenshots/live/live_14_officer_broadcast.png) |
-
-### 🔬 Researcher Portal (Live Backend Data)
-
-| Preview | Screen & Download |
-| :---: | :--- |
-| <img src="./screenshots/live/live_15_researcher_insights.png" width="380" alt="Satellite Data Insights" /> | **Satellite Data Insights** — Live `4 Total Plots`, `4 Total Scans`, `0.44 Avg NDVI`, **NDVI Monthly Trend** chart & **Health Distribution** donut (`25%` each).<br />[⬇️ Download `live_15_researcher_insights.png`](./screenshots/live/live_15_researcher_insights.png) |
-| <img src="./screenshots/live/live_16_researcher_training.png" width="380" alt="AI Training Center" /> | **AI Training Center** — Live verified **Sample #1** leaf image (`Downy Mildew`, `100.0%` confidence, verified by `Sandaru`), `100%` verification rate, JSON & ZIP image export.<br />[⬇️ Download `live_16_researcher_training.png`](./screenshots/live/live_16_researcher_training.png) |
-
-### 🛡️ Administrator Portal
-
-| Preview | Screen & Download |
-| :---: | :--- |
-| <img src="./screenshots/roles/role4_admin_02_user_management.png" width="380" alt="User Management" /> | **User Account Management** — Platform-wide role inspection, block/unblock controls & daily restriction policy enforcement.<br />[⬇️ Download `role4_admin_02_user_management.png`](./screenshots/roles/role4_admin_02_user_management.png) |
-| <img src="./screenshots/roles/role4_admin_03_support_tickets.png" width="380" alt="Problem Reports" /> | **Problem Reports & Support Tickets** — Triage landing-page user inquiries, filter by category/priority & send resolutions.<br />[⬇️ Download `role4_admin_03_support_tickets.png`](./screenshots/roles/role4_admin_03_support_tickets.png) |
-
-> **Additional Screenshot Packs:** Clean single-view captures live in [`screenshots/`](./screenshots/), full role archives live in [`screenshots/roles/`](./screenshots/roles/), and annotated UI walkthroughs live in [`screenshots/annotated/`](./screenshots/annotated/).
 
 ---
 
@@ -470,18 +421,8 @@ All requests target `http://127.0.0.1:8000` with `Authorization: Bearer <access_
 
 ---
 
-## 🤝 Contributing & License
-
-Contributions, bug reports, and feature requests are welcome:
-
-1. Fork the repository
-2. Create a branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m "feat: describe your change"`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
-
-This frontend is maintained as part of the **WatermelonAI** intelligent agriculture platform by **[Gangula-Sandaru](https://github.com/Gangula-Sandaru)**. Contact the repository owner for licensing and deployment terms.
-
 <div align="center">
   <sub>Built with care for smarter, sustainable watermelon farming across South Asia.</sub>
+  <br><br>
+  <strong>🍉 Happy Coding! 🚀</strong>
 </div>
