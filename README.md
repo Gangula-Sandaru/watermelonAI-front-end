@@ -429,10 +429,21 @@ Common issues and recommended solutions when running or using WatermelonAI.
 | **Dashboard Data Not Updating** | Check backend API availability, authentication status, and network requests in the browser's developer console. |
 | **Satellite or NDVI Data Unavailable** | Verify the satellite data integration, Google Earth Engine configuration, and availability of the required Sentinel-2 imagery for the selected location. |
 
-**Still experiencing issues?**
+## 🔒 Repository & Source Code
 
-Check the backend and frontend terminal logs, inspect failed network requests in your browser's developer tools, and verify that all required services and environment variables are correctly configured.
----
+This repository contains the **WatermelonAI Frontend**, providing the user interface and interactive features of the platform.
+
+- **Frontend:** Publicly available in this repository.
+- **Backend:** Currently maintained in a private repository and is not publicly accessible.
+- **AI Models & Services:** Backend-dependent AI inference and related services are managed separately.
+
+The backend source code may be made publicly available in the future.
+
+
+
+**Need Help?**
+
+If you encounter any issues while using WatermelonAI, review the available documentation and check your frontend browser console for errors. Since the backend source code is currently private, backend-related issues may require assistance from the project maintainer.
 
 <div align="center">
   <sub>Built with care for smarter, sustainable watermelon farming across South Asia.</sub>
