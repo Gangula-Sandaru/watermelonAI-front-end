@@ -441,9 +441,11 @@ The backend source code may be made publicly available in the future.
 
 
 
-**Need Help?**
+**Need Help or Want to Try WatermelonAI?**
 
-If you encounter any issues while using WatermelonAI, review the available documentation and check your frontend browser console for errors. Since the backend source code is currently private, backend-related issues may require assistance from the project maintainer.
+If you encounter any issues, have questions, or would like to try the WatermelonAI platform, feel free to reach out to me. I'd be happy to help you explore the project and its capabilities!
+
+
 
 <div align="center">
   <sub>Built with care for smarter, sustainable watermelon farming across South Asia.</sub>
