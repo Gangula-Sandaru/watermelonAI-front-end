@@ -7,9 +7,11 @@
 
 # WatermelonAI — Frontend Platform
 
-### Intelligent Precision Agriculture, AI Leaf Disease Diagnosis & Satellite NDVI Monitoring
+### Intelligent Precision Agriculture, AI-Powered Leaf Disease Diagnosis & Satellite Remote Sensing
 
-An enterprise-grade, multi-role **React 19 · Vite 8 · Tailwind CSS v4** single-page application empowering watermelon farmers, agricultural extension officers, researchers, and platform administrators with real-time AI diagnostics, satellite vegetation analytics, weather-driven disease risk alerts, expert escalation workflows, and native trilingual localization (**English · Sinhala · Tamil**).
+An enterprise-grade, multi-role **React 19 · Vite 8 · Tailwind CSS v4** single-page application empowering watermelon farmers, agricultural extension officers, researchers, and platform administrators through AI-powered leaf disease diagnosis, satellite-based remote sensing, NDVI vegetation monitoring, and weather-driven disease risk assessment.
+
+Integrating **ground-level crop images** for deep learning-based disease classification with **Sentinel-2 multispectral satellite imagery**, accessed through **Google Earth Engine (GEE)**, to calculate NDVI and monitor crop health, vegetation conditions, and spatial variations across farmland. The platform also incorporates weather data for environmental monitoring and disease risk alerts, alongside expert consultation, disease escalation workflows, and native trilingual localization (**English · Sinhala · Tamil**).
 
 <p>
   <img src="https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
@@ -28,7 +30,7 @@ An enterprise-grade, multi-role **React 19 · Vite 8 · Tailwind CSS v4** single
   <a href="#-light--dark-theme">Themes</a> ·
   <a href="#-roles--access-control">RBAC</a> ·
   <a href="#-tech-stack">Tech Stack</a> ·
-  <a href="#-screenshots-gallery-downloadable">Screenshots</a> ·
+ <!--<a href="#-screenshots-gallery-downloadable">Screenshots</a> · -->
   <a href="#-getting-started">Quick Start</a> ·
   <a href="#-api-integration-directory">API Reference</a>
 </p>
@@ -45,14 +47,14 @@ An enterprise-grade, multi-role **React 19 · Vite 8 · Tailwind CSS v4** single
 4. [Architecture](#-architecture)
 5. [Roles & Access Control](#-roles--access-control)
 6. [Tech Stack](#-tech-stack)
-7. [Screenshots Gallery (Downloadable)](#-screenshots-gallery-downloadable)
-8. [Repository Structure](#-repository-structure)
-9. [Getting Started](#-getting-started)
-10. [Configuration & Runtime Events](#-configuration--runtime-events)
-11. [API Integration Directory](#-api-integration-directory)
-12. [Localization & Theming](#-localization--theming)
-13. [Troubleshooting & FAQ](#-troubleshooting--faq)
-14. [Contributing & License](#-contributing--license)
+<!--7. [Screenshots Gallery (Downloadable)](#-screenshots-gallery-downloadable) -->
+7. [Repository Structure](#-repository-structure)
+8. [Getting Started](#-getting-started)
+9. [Configuration & Runtime Events](#-configuration--runtime-events)
+10. [API Integration Directory](#-api-integration-directory)
+11. [Localization & Theming](#-localization--theming)
+12. [Troubleshooting & FAQ](#-troubleshooting--faq)
+13. [Contributing & License](#-contributing--license)
 
 ---
 
@@ -63,11 +65,7 @@ Recorded directly against the **live running React frontend (`localhost:5173`) a
 <div align="center">
   <img src="./screenshots/watermelonai_live_demo.gif" alt="WatermelonAI Live Frontend Walkthrough Demo" width="920" />
   <br />
-  <sub>
-    <a href="./screenshots/watermelonai_live_demo.gif" download><b>⬇️ Download Live Demo GIF (5.89 MB · 960×600 · 64 frames)</b></a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <a href="./screenshots/watermelonai_demo.gif" download>⬇️ Download Standard Demo GIF (4.99 MB)</a>
-  </sub>
+  
 </div>
 
 ---
@@ -79,7 +77,7 @@ A pre-render bootstrap script in `index.html` guarantees **zero theme flash** on
 | ☀️ Light Mode (Live Farmer Dashboard) | 🌙 Dark Mode (Live Farmer Dashboard) |
 | :---: | :---: |
 | <img src="./screenshots/live/live_05_farmer_dashboard.png" width="440" alt="Light Mode Dashboard" /> | <img src="./screenshots/live/live_12_dashboard_dark.png" width="440" alt="Dark Mode Dashboard" /> |
-| <sub>Live Anuradhapura weather alert: `27°C · 89% Humidity · 14 km/h Wind · Heavy Rain`</sub><br />[⬇️ Download Light PNG](./screenshots/live/live_05_farmer_dashboard.png) | <sub>Synchronized Recharts hover tooltip, dark slate palette & accessible contrast</sub><br />[⬇️ Download Dark PNG](./screenshots/live/live_12_dashboard_dark.png) |
+| <sub>Live Anuradhapura weather alert: `27°C · 89% Humidity · 14 km/h Wind · Heavy Rain`</sub> | <sub>Synchronized Recharts hover tooltip, dark slate palette & accessible contrast</sub> |
 
 ---
 
