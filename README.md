@@ -404,21 +404,34 @@ All requests target `http://127.0.0.1:8000` with `Authorization: Bearer <access_
 </details>
 
 ---
-
 ## 🌐 Localization & Theming
 
-- **Trilingual Dictionary (`src/app/utils/translations.ts`)** — Full runtime translations for **English (`en`)**, **Sinhala (`si`)**, and **Tamil (`ta`)** consumed through the `useTranslation()` hook.
-- **Role-Aware Theme Behavior** — Public and authentication pages intentionally render in crisp light mode for visual clarity, while all authenticated dashboards support instant switching between **Light** and **Dark** modes.
+WatermelonAI is designed with accessibility and user experience in mind, supporting multiple languages and personalized dashboard appearances.
+
+- **Trilingual Language Support** — Provides runtime translations in **English (`en`)**, **Sinhala (`si`)**, and **Tamil (`ta`)** through the centralized translation dictionary at `src/app/utils/translations.ts`, accessed using the `useTranslation()` hook.
+- **Dynamic Language Switching** — Allows users to interact with the application in their preferred supported language.
+- **Role-Aware Theming** — Public-facing and authentication pages maintain a consistent light appearance for better readability, while authenticated dashboards support instant switching between **Light Mode** and **Dark Mode**.
+- **Consistent User Experience** — Language and theme configurations help maintain a unified interface across the application's supported modules.
 
 ---
 
 ## 🛠️ Troubleshooting & FAQ
 
-- **Model shows `OFFLINE` on AI Disease Diagnosis:** Ensure the backend AI inference service is loaded and reachable at `/api/disease/model/info/` and `/api/disease/model/available/`.
-- **Session redirects back to `/login`:** The backend returned `401 Unauthorized` (expired or missing JWT token). Sign in again to refresh `access_token`.
-- **Leaflet map tiles look blank:** Verify outbound internet access for satellite basemap tiles and ensure container height is intact.
-- **CORS / network error on login:** Confirm the Django server is running on `http://127.0.0.1:8000` with CORS configured for `http://localhost:5173`.
+Common issues and recommended solutions when running or using WatermelonAI.
 
+| Issue | Possible Cause & Solution |
+|---|---|
+| **AI Model Shows `OFFLINE`** | The backend AI inference service may not be running or the model may not have loaded successfully. Verify that the backend is accessible and check `/api/disease/model/info/` and `/api/disease/model/available/`. |
+| **Repeated Redirect to `/login`** | The authentication session may have expired or the JWT token may be missing or invalid. Sign in again to obtain a valid `access_token`. |
+| **Leaflet Map Tiles Not Loading** | Check your internet connection and verify that the configured map tile provider is accessible. Also ensure the map container has a valid height. |
+| **CORS or Network Error During Login** | Ensure the Django backend is running at `http://127.0.0.1:8000` and that CORS settings allow requests from the frontend origin, typically `http://localhost:5173`. |
+| **Disease Detection Request Fails** | Confirm that the AI inference endpoint is reachable, the uploaded image meets the supported input requirements, and the backend logs contain no model inference errors. |
+| **Dashboard Data Not Updating** | Check backend API availability, authentication status, and network requests in the browser's developer console. |
+| **Satellite or NDVI Data Unavailable** | Verify the satellite data integration, Google Earth Engine configuration, and availability of the required Sentinel-2 imagery for the selected location. |
+
+**Still experiencing issues?**
+
+Check the backend and frontend terminal logs, inspect failed network requests in your browser's developer tools, and verify that all required services and environment variables are correctly configured.
 ---
 
 <div align="center">
