@@ -5,7 +5,7 @@
      width="104"
      height="104" />
 
-# WatermelonAI — Frontend Platform
+# WatermelonAI
 
 ### Intelligent Precision Agriculture, AI-Powered Leaf Disease Diagnosis & Satellite Remote Sensing
 
