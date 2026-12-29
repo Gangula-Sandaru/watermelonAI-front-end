@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./watermelon_logo.png" alt="WatermelonAI Logo" width="104" height="104" />
+<img src="./screenshots/watermelon_logo.png"
+     alt="WatermelonAI Logo"
+     width="104"
+     height="104" />
 
 # WatermelonAI — Frontend Platform
 
